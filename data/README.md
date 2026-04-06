@@ -1,7 +1,5 @@
 # Dataset
 
-Place your CSV files here. Two files are expected:
-
 | File | Purpose |
 |------|---------|
 | `energydata_main.csv` | Training and evaluation data |
